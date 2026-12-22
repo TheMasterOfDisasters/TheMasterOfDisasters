@@ -54,3 +54,5 @@ More projects live at [github.com/hangry-labs](https://github.com/hangry-labs).
 - 🧪 [Hangry Labs on GitHub](https://github.com/hangry-labs)
 
 For humanity and the power of nuggets.
+
+[Rights reservation](RIGHTS.md)
